@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.csv
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+.pytest_cache/
